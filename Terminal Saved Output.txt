@@ -22,7 +22,7 @@ bash-3.2$ nano hello.html
 
 
 
-  UW PICO 5.09                    File: hello.html                    Modified  
+  UW PICO 5.09                    lab 1: hello.html                    Modified  
 
 <!DOCTYPE html>
 <html lang="en">
